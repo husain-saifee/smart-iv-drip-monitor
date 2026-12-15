@@ -1,0 +1,26 @@
+name: Bug Report
+description: Report a firmware, calculation, or simulator bug
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug, expected behavior, and observed behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Commands, hardware setup, or simulator JSON input that triggers the issue.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Board/toolchain (e.g., ESP32 DevKit v1 + PlatformIO 6.1.18, Windows 10 / g++).
+    validations:
+      required: false

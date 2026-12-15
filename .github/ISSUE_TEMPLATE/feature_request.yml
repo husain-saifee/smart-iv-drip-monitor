@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose an improvement to the firmware, simulator, or documentation
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What limitation or use case does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the minimal change needed.
+    validations:
+      required: true
