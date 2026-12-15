@@ -1,0 +1,46 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+secrets.h
+include/secrets.h
+*.key
+*.pem
+kaggle.json
+
+# Datasets & model weights
+*.csv
+*.tsv
+*.parquet
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.weights
+
+# Build outputs & binaries
+.pio/
+build/
+dist/
+*.exe
+*.o
+*.obj
+*.out
+*.bin
+*.elf
+
+# Language environments & caches
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Temp capture & intermediate asset files
+assets/_*
+assets/*.html
+*.log
+.DS_Store
+Thumbs.db
